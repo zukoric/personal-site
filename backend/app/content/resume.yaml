@@ -1,0 +1,82 @@
+name: "Ricardo Munoz"
+location: "San Jose, CA"
+email: "ricardomunoz944@gmail.com"
+phone: "(831) 236-0742"
+linkedin_url: "https://linkedin.com/in/riamunoz/"
+summary: "Software Engineer with 6 years of cybersecurity experience at Splunk/Cisco specializing in backend development for the Splunk SOAR (Security Orchestration, Automation & Response) product. Transitioned into Revenue Operations, first optimizing CRM systems and sales workflows for a top-performing water filtration company in Silicon Valley, and now driving sales pipeline optimization and cross-functional workflow automation for an AI marketing startup based in Palo Alto."
+
+experience:
+  - company: "Blazel"
+    company_url: "https://www.blazel.com"
+    location: "Palo Alto, CA"
+    job_title: "Automation Engineer"
+    start_date: "December 2025"
+    end_date: null
+    bullets:
+      - "Built CRM connectors for Blazel's platform that sync customer records, inbound leads, and LinkedIn engagement data (reactions, comments, profile views) across Attio, HubSpot, and Salesforce."
+      - "Developed a LinkedIn Post Analytics Tracker that captures client post data via webhook, triggers a subworkflow one week post-publish to retrieve engagement metrics, and benchmarks against historical data, providing retention and content insights."
+      - "Automated inbound lead routing by integrating Calendly webhooks with HubSpot and Slack, creating enriched contact records, assigning leads to AEs via round robin, and delivering real-time Slack notifications."
+      - "Built a podcast subscriber automation that captures website sign-ups, creates tagged HubSpot contacts, and emails subscribers on new episode releases via RSS feed."
+
+  - company: "Soft Patagonian Water Conditioning"
+    company_url: "https://www.softpatagonian.com"
+    location: "San Jose, CA"
+    job_title: "Automation Engineer & Technical Sales"
+    start_date: "February 2024"
+    end_date: "December 2025"
+    bullets:
+      - "Designed and built a relational SQL database to manage all customer and installation records (addresses, system specs, and service history) and wrote Python scripts to automate service reminders and drive operational workflows across the business."
+      - "Designed and implemented CRM and sales workflow automation for quotes, scheduling, and lead tracking, improving internal logistics and usability."
+      - "Built and optimized digital marketing campaigns (Google Ads, Yelp, Meta/Instagram, GA4), driving a 39% increase in sales."
+      - "Closed $1.8M in 400+ sales through a consultative technical sales approach in a founder-led startup."
+
+  - company: "Splunk (Cisco)"
+    company_url: null
+    location: "San Francisco & San Jose, CA"
+    job_title: "Software Engineer III"
+    start_date: "April 2018"
+    end_date: "January 2024"
+    bullets:
+      - "Developed Python-based integration apps connecting Splunk SOAR with third-party security tools via APIs, automating security operations and improving incident response speed. Handled API authentication, request/response processing, and data mapping into SOAR artifacts for automated playbooks."
+      - "Traveled on-site to diagnose customer environment issues and engineer custom automation playbooks; architected the SOAR REST API v2 using OpenAPI specifications."
+
+skills:
+  - category: "Programming & Scripting"
+    skills:
+      - "Python"
+      - "SQL"
+      - "REST API Integrations"
+      - "Command Line / Bash"
+  - category: "AI-Enabled Workflows"
+    skills:
+      - "OpenAI / Codex"
+      - "Claude Code"
+      - "ChromaDB"
+      - "FastAPI"
+  - category: "DevOps & Infrastructure"
+    skills:
+      - "GitLab/GitHub CI/CD"
+      - "Docker"
+      - "AWS"
+  - category: "Automation & Workflow Tools"
+    skills:
+      - "n8n"
+      - "Zapier"
+      - "Apify (Headless Browser & Web Scraping)"
+      - "Slack Bot Development"
+  - category: "Security Automation"
+    skills:
+      - "Splunk SOAR"
+  - category: "CRM & Business Systems"
+    skills:
+      - "Attio"
+      - "HubSpot"
+      - "DocuSign API"
+      - "Stripe API"
+      - "Intuit QuickBooks"
+
+education:
+  - school: "University of California, Santa Cruz – Jack Baskin School of Engineering"
+    degree: "Bachelor of Science, Computer Science"
+    start_date: "September 2013"
+    end_date: "June 2017"
